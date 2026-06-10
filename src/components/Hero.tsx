@@ -36,7 +36,7 @@ const Hero = () => {
       </motion.div>
 
       {/* --- MAIN CENTERED CONTENT --- */}
-      <div className="relative z-10 flex flex-col items-center justify-center grow gap-4 text-4xl sm:text-5xl md:text-6xl font-medium text-center px-4 w-full max-w-5xl mx-auto mb-16">
+      <div className="relative z-10 flex flex-col items-center justify-center grow gap-4 text-4xl sm:text-xl md:text-6xl font-medium text-center px-4 w-full max-w-5xl mx-auto mb-16">
           
           <p>
               The <span className="relative inline-block z-10">
@@ -59,7 +59,7 @@ const Hero = () => {
               </span> Quo with
           </p>
 
-          <p className="mt-8 md:mt-12 text-base sm:text-lg md:text-xl font-['Satoshi',sans-serif] font-black max-w-3xl leading-relaxed">
+          <p className="mt-6 md:mt-8 text-base sm:text-lg md:text-xl font-['Satoshi',sans-serif] font-black max-w-3xl leading-relaxed">
             We are a team of strategists, designers, communicators, and researchers. Together,
             we believe that progress only happens when you refuse to play things safe.
           </p>
@@ -68,7 +68,7 @@ const Hero = () => {
 
       {/* --- ZIGZAG BOTTOM AVATARS --- */}
 
-      <div className="relative w-full flex justify-between px-2 md:px-8 z-20 overflow-x-auto pt-8 pb-12 scrollbar-none shrink-0">
+      <div className="relative w-full flex justify-between mb-8 px-2 md:px-8 z-20 overflow-x-auto pt-8 pb-12 scrollbar-none shrink-0">
         {bottomImages.map((url, idx) => (
           <div 
             key={idx}

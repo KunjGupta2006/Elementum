@@ -35,7 +35,7 @@ const Offerings = () => {
           <img src={squigglyLine} alt="Decorative line" className="w-100 xl:w-125 object-contain opacity-70" />
         </div>
 
-        <h2 className="relative z-10 text-5xl md:text-7xl lg:text-[90px] leading-[1.1] font-medium tracking-tight">
+        <h2 className="relative z-10 text-2xl md:text-3xl lg:text-[64px] leading-[1.1] font-medium tracking-tight">
           What we{" "}
           <span className="relative inline-block z-10">
             can
@@ -43,12 +43,12 @@ const Offerings = () => {
             <img 
               src={greenHighlight} 
               alt="Highlight" 
-              className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[130%] h-[70%] -z-10 object-cover rounded-2xl " 
+              className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[130%] h-[70%] -z-10 object-cover rounded-xl " 
             />
           </span>
           <br className="hidden sm:block" /> {/* Line break only triggers on screens larger than mobile */}
           
-          <span className="relative inline-block z-10 mt-2 sm:mt-4 md:mt-0">
+          <span className="relative inline-block z-10 mt-1 sm:mt-4 md:mt-0">
             offer
             {/* Yellow Hand-drawn Underline */}
             <img 
@@ -62,7 +62,7 @@ const Offerings = () => {
       </div>
 
       {/* --- SERVICES LIST --- */}
-      <div className="w-full max-w-6xl mx-auto border-t border-gray-300">
+      <div className="w-full max-w-6xl -mt-2 mx-auto border-t border-gray-300">
         {services.map((item) => (
           // 'group' utility allows triggering effects on child elements (like the arrow) when hovering the parent row
           <div 
@@ -71,13 +71,13 @@ const Offerings = () => {
           >
             
             {/* Context/Subtitle */}
-            <div className="w-full md:w-1/4 pl-4 mb-3 md:mb-0 font-['Satoshi',sans-serif] font-black text-sm md:text-base text-gray-600 md:text-gray-800 pr-4">
+            <div className="w-full md:w-1/4 pl-4 mb-3 md:mb-0 font-['Satoshi',sans-serif] font-black text-xs md:text-base text-gray-600 md:text-gray-800 pr-4">
               {item.desc}
             </div>
 
             {/* Main Title */}
             <div className="relative w-full md:w-1/2 flex items-center justify-start lg:justify-center">
-              <h3 className="text-3xl sm:text-4xl lg:text-5xl font-medium text-left text-black relative z-10 transition-transform group-hover:scale-[1.02]">
+              <h3 className="text-1xl sm:text-2xl lg:text-3xl font-medium text-left text-black relative z-10 transition-transform group-hover:scale-[1.02]">
                 {item.title}
               </h3>
             </div>

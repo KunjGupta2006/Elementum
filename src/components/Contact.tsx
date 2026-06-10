@@ -14,7 +14,7 @@ const Contact = () => {
         </div>
 
         {/* --- TOP SECTION: NEWSLETTER --- */}
-        <div className="relative z-10 flex flex-col items-center text-center w-full">
+        <div className="relative z-10 flex flex-col text-center w-full">
             
             {/* TOP VECTORS - Rendered in native flow at the very top edge with no top margins */} 
             <div className="flex items-center -mt-5 justify-center z-0 w-full bg-transparent">

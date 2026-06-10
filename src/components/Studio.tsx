@@ -9,7 +9,7 @@ const Studio = () => {
     <main className="relative w-full min-h-screen bg-white text-black py-20 px-6 md:px-16 lg:px-32 overflow-hidden">
       
       {/* --- BACKGROUND GLOWS & LINES --- */}
-      <div className="absolute top-[10%] left-[50%] -translate-x-1/2 w-64 h-64 md:w-96 md:h-96 bg-[#FF2020] blur-[100px] rounded-full z-0 pointer-events-none opacity-50"></div>
+      <div className="absolute top-[10%] left-[47%] -translate-x-1/2 w-52 h-52 md:w-56 md:h-56 bg-[#FF2020] blur-[65px] rounded-full z-0 pointer-events-none opacity-60"></div>
       
       <div className="absolute top-[20%] left-[10%] w-full h-full pointer-events-none opacity-80 hidden lg:block">
         <img src={redWindingLine} alt="Connecting line" className="w-full h-auto object-cover" />
@@ -21,7 +21,7 @@ const Studio = () => {
         
         {/* Text Section (Top on mobile/tablet) */}
         <div className="w-full lg:w-1/2 flex flex-col items-start lg:pt-10">
-          <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-medium leading-[1.1] tracking-tight mb-6 lg:mb-8">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-medium leading-[1.1] tracking-tight mb-6 lg:mb-8">
             <span className="relative inline-block z-10">
               Tomorrow
               <img src={yellowUnderline} alt="underline" className="absolute left-0 -bottom-1 lg:-bottom-4 w-[110%] h-auto -z-10 object-contain" />
@@ -49,8 +49,8 @@ const Studio = () => {
         </div>
 
         {/* Image Section (Forced to bottom via flex-col on mobile/tablet) */}
-        <div className="w-full lg:w-1/2 flex justify-center lg:justify-end relative mt-8 lg:mt-0">
-          <div className="relative w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 shrink-0 z-10">
+        <div className="w-full lg:w-1/3 flex justify-center lg:justify-end relative mt-8 lg:mt-0">
+          <div className="relative w-56 h-56 md:w-64 md:h-64 lg:w-80 lg:h-80 shrink-0 z-10">
             <div className="absolute -right-2 -top-4 lg:-right-4 lg:-top-8 w-20 h-20 lg:w-32 lg:h-32 bg-[#FF7373] rotate-12 -z-10"></div>
             <img src={meetingImg} alt="Team Meeting" className="w-full h-full object-cover rounded-full shadow-lg border-4 border-white" />
           </div>
@@ -65,7 +65,7 @@ const Studio = () => {
         
         {/* Image Section (Forced to bottom via flex-col-reverse on mobile/tablet) */}
         <div className="w-full lg:w-1/2 flex justify-center lg:justify-start relative mt-16 lg:mt-0">
-          <div className="relative w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 shrink-0 z-10">
+          <div className="relative w-56 h-56 md:w-64 md:h-64 lg:w-80 lg:h-80 shrink-0 z-10">
             <div className="absolute -left-6 lg:-left-12 top-6 lg:top-10 w-16 h-16 lg:w-28 lg:h-28 bg-[#FF7373] [clip-path:polygon(50%_0%,0%_100%,100%_100%)] -rotate-12 -z-10"></div>
             <div className="absolute left-1/2 -bottom-8 lg:-bottom-16 w-20 h-20 lg:w-32 lg:h-32 bg-[#FF7373] [clip-path:polygon(50%_0%,0%_100%,100%_100%)] rotate-12 -z-10"></div>
             <img src={workingImg} alt="Working on laptops" className="w-full h-full object-cover rounded-full shadow-lg border-4 border-white" />
@@ -74,7 +74,7 @@ const Studio = () => {
 
         {/* Text Section (Top on mobile/tablet) */}
         <div className="w-full lg:w-1/2 flex flex-col items-start lg:pl-16">
-          <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-medium leading-[1.1] tracking-tight mb-6 lg:mb-8">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-medium leading-[1.1] tracking-tight mb-6 lg:mb-8">
             <span className="relative inline-block z-10">
               See
               <img src={greenHighlight} alt="highlight" className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[130%] h-[120%] -z-10 object-contain" />

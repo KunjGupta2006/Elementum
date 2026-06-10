@@ -25,7 +25,7 @@ const Review = () => {
       {/* Left Cluster */}
       <div className="hidden lg:block absolute left-[8%] top-[15%] w-20 xl:w-24 h-20 xl:h-24 shadow-lg rounded-full">{ImageEllipse(url1)}</div>
       <div className="hidden lg:block absolute left-[5%] top-[35%] w-10 xl:w-12 h-10 xl:h-12 shadow-sm rounded-full">{ImageEllipse(url2)}</div>
-      <div className="hidden lg:block absolute left-[12%] top-[45%] w-24 xl:w-32 h-24 xl:h-32 shadow-xl rounded-full z-10">{ImageEllipse(url3)}</div>
+      <div className="hidden lg:block absolute left-[12%] top-[45%] w-24 xl:w-32 h-24 xl:h-32 shadow-xl rounded-full z-50">{ImageEllipse(url3)}</div>
       <div className="hidden lg:block absolute left-[4%] bottom-[20%] w-16 xl:w-20 h-16 xl:h-20 shadow-md rounded-full z-50">{ImageEllipse(url4)}</div>
 
       {/* Right Cluster */}
